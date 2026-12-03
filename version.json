@@ -1,0 +1,16 @@
+{
+  "phone": {
+    "versionCode": 22,
+    "versionName": "1.0.12",
+    "apk": "Yutika-1.0.12.apk",
+    "sha256": "fba6adb4add0cf3982ba3fdefe80428f4d22cae0bcab69050cf39dbd9643fa55",
+    "size": 2060956
+  },
+  "tv": {
+    "versionCode": 25,
+    "versionName": "1.1.1",
+    "apk": "YutikaTV-1.1.1.apk",
+    "sha256": "5b97d1e9625b4b425c031500e21712ff979bd375b805c0298312d429ef8bb245",
+    "size": 154253
+  }
+}
