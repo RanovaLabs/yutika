@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yutika downloads</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #07060f;
+         font: 18px/1.5 system-ui, -apple-system, Roboto, sans-serif; color: #eceaf5; }
+  main { width: min(560px, 90vw); }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  p { color: #a9a4c0; margin: 0 0 28px; }
+  a.app { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px;
+          margin-bottom: 14px; border-radius: 16px; background: #15132a; color: inherit; text-decoration: none;
+          outline: none; border: 2px solid transparent; }
+  a.app:hover, a.app:focus { border-color: #ff3b5c; background: #1c1936; }
+  b { font-size: 20px; } span { color: #a9a4c0; font-size: 15px; }
+  .get { color: #ff3b5c; font-weight: 600; white-space: nowrap; }
+  h2 { font-size: 20px; margin: 36px 0 14px; color: #e0a84a; }
+  .big { display: flex; gap: 16px; padding: 20px 24px; border-radius: 16px; border: 2px solid #e0a84a55;
+         background: linear-gradient(135deg, #1d2547, #12142a); }
+  .big img { border-radius: 14px; flex: none; }
+  .big p { margin: 4px 0 2px; font-size: 16px; color: #cfcbe0; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btns a { padding: 9px 16px; border-radius: 10px; border: 2px solid #e0a84a; color: #e0a84a; font-size: 16px; font-weight: 600; text-decoration: none; outline: none; }
+  .btns a.main { background: #e0a84a; color: #14161a; }
+  .btns a:hover, .btns a:focus { box-shadow: 0 0 0 3px #eceaf5; }
+  .tip { margin: 28px 0 0; font-size: 15px; } .tip b { font-size: inherit; color: #eceaf5; }
+  main { padding: 32px 0; }
+</style></head>
+<body><main>
+  <h1>Yutika</h1>
+  <p>Latest builds · updated 2026-12-16</p>
+  <a class="app" href="YutikaTV-1.1.1.apk" autofocus><div><b>Yutika TV 1.1.1</b><br><span>Google TV / Android TV · 0.1 MB</span></div><div class="get">Download</div></a>
+  <a class=app href=Yutika-1.0.12.apk><div><b>Yutika 1.0.12</b><br><span>Android phone · 2.0 MB</span></div><div class=get>Download</div></a>
+  <h2>Meet Yutika's big brother, Mirrora</h2>
+  <div class="app big">
+    <img src="https://ranovalabs.github.io/mirrora/assets/icon.png" alt="" width="64" height="64">
+    <div><b>Mirrora 1.2</b>
+      <p>Your iPhone, iPad or Mac on the big screen. Free, no ads.</p>
+      <span>Google TV / Android TV · 1.9 MB</span>
+      <div class="btns"><a class="main" href="https://play.google.com/store/apps/details?id=com.ranovalabs.mirror">Get it on Google Play</a><a href="https://github.com/RanovaLabs/mirrora/releases/download/v1.2/Mirrora-1.2.apk">Download APK</a></div></div></div>
+  <p class="tip"><b>On a TV?</b> Install the free Downloader app from Google Play and enter <b>ranovalabs.github.io/yutika</b>. It brings up the install screen when a download finishes.</p>
+</main>
+<script>
+// A page can't open a finished download, so say what to do next.
+document.querySelectorAll('a[href*=".apk"]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var note = a.closest('.app').querySelector('span');
+    note.setAttribute('role', 'status');
+    note.textContent = /Android/i.test(navigator.userAgent)
+      ? 'Downloading… When it finishes, choose Open, then Install.'
+      : 'Downloading… Copy it to your Android device, then open it to install.';
+  });
+});
+</script></body></html>
